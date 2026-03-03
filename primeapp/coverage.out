@@ -1,0 +1,10 @@
+mode: set
+primeapp/main.go:5.14,7.2 0 0
+primeapp/main.go:9.36,11.22 1 1
+primeapp/main.go:11.22,13.3 1 1
+primeapp/main.go:16.2,16.11 1 1
+primeapp/main.go:16.11,18.3 1 1
+primeapp/main.go:21.2,21.28 1 1
+primeapp/main.go:21.28,22.15 1 1
+primeapp/main.go:22.15,25.4 1 1
+primeapp/main.go:29.2,29.53 1 1

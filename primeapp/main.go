@@ -14,7 +14,7 @@ func isPrime(n int) (bool, string) {
 
 	// negative numbers are not prime
 	if n < 0 {
-		return false, fmt.Sprintf("%d is not a prime number, by definition", n)
+		return false, fmt.Sprintf("%d negative numbers are not prime numbers, by definition", n)
 	}
 
 	// use the modulus operator repeatedly to see if we have a prime number

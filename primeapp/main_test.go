@@ -1,5 +1,4 @@
 /*
-
 test file rules:
 - test files must live in the same directory as the code they are testing
 - test files must end with the suffix "_test.go"
@@ -12,6 +11,9 @@ tests in go are all functions, and
 
 to run tests:
 - go test -v .
+- go test -cover .
+- go test -coverprofile=coverage.out .
+- go tool cover -html=coverage.out
 
 table tests:
 - primeTests is a table of tests
@@ -34,7 +36,7 @@ func Test_isPrime(t *testing.T) {
 		{"prime", 7, true, "7 is a prime number"},
 		{"not prime", 10, false, "10 is not a prime number, it is divisible by 2"},
 		{"not prime by def", 0, false, "0 is not a prime number, by definition"},
-		{"not prime negative", -1, false, "-1 is not a prime number, by definition"},
+		{"not prime negative", -1, false, "-1 negative numbers are not prime numbers, by definition"},
 	}
 
 	for _, e := range primeTests {
